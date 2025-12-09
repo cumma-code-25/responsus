@@ -2,13 +2,20 @@ import React from 'react';
 import { SquareActivity } from 'lucide-react'; 
 
 const Footer = () => {
+  const scrollToSection = (id) => {
+    const element = document.getElementById(id);
+    if (element) {
+      element.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
   const navLinks = [
-    "Home",
-    "About Us",
-    "Who can join Us?",
-    "Why us?",
-    "Initiatives",
-    "Contact Us"
+    { text: "Home", id: "home" },
+    { text: "About Us", id: "about" },
+    { text: "Who can join Us?", id: "join" },
+    { text: "Why with Us?", id: "why" },
+    { text: "Initiatives", id: "initiatives" },
+    { text: "Contact Us", id: "contact" }
   ];
 
   return (
@@ -38,11 +45,15 @@ const Footer = () => {
         <nav className="flex flex-wrap justify-center items-center gap-x-8 gap-y-4 mb-16">
           {navLinks.map((link) => (
             <a 
-              key={link} 
-              href="#" 
+              key={link.id}
+              href={`#${link.id}`}
+              onClick={(e) => {
+                e.preventDefault();
+                scrollToSection(link.id);
+              }}
               className="text-gray-800 hover:text-green-600 transition-colors text-base font-medium"
             >
-              {link}
+              {link.text}
             </a>
           ))}
         </nav>
