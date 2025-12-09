@@ -13,7 +13,6 @@ const Navbar = () => {
   };
 
   const handleClick = () => {
-    window.location.href = "https://www.cumma.in";
   };
 
   return (
