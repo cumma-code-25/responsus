@@ -35,7 +35,7 @@ const ResponsusAboutSection = () => {
               >
                 <div className="relative">
                   <img
-                    src="/src/images/office.png"
+                    src="/office.png"
                     alt="Office view"
                     className="w-full h-64 sm:h-80 md:h-full object-cover grayscale"
                   />
@@ -51,7 +51,7 @@ const ResponsusAboutSection = () => {
                     </h3>
                   </div>
                   <img
-                    src="/src/images/shade.svg"
+                    src="/shade.svg"
                     alt="Sidebar decoration"
                     className="absolute bottom-0 right-0 h-40 sm:h-60 md:h-80 z-0"
                   />
@@ -112,7 +112,7 @@ const ResponsusAboutSection = () => {
               >
                 <div className="relative">
                   <img
-                    src="/src/images/office.png"
+                    src="/office.png"
                     alt="Office view"
                     className="w-full h-64 sm:h-80 md:h-full object-cover grayscale"
                   />
@@ -128,7 +128,7 @@ const ResponsusAboutSection = () => {
                     </h3>
                   </div>
                   <img
-                    src="/src/images/shade.svg"
+                    src="/shade.svg"
                     alt="Sidebar decoration"
                     className="absolute bottom-0 right-0 h-40 sm:h-60 md:h-80 z-0"
                   />
@@ -138,7 +138,7 @@ const ResponsusAboutSection = () => {
             {/* Decorative Arrow */}
             <div className="hidden lg:block">
               <img
-                src="/src/images/twirl.svg"
+                src="/twirl.svg"
                 alt=""
                 className="ml-86 relative h-20 md:h-28 -rotate-[30deg]"
               />
@@ -153,7 +153,7 @@ const ResponsusAboutSection = () => {
               <div className="bg-gradient-to-br from-green-600 to-teal-700 rounded-[100px_30px_30px_30px] md:rounded-[150px_40px_40px_40px] md:rounded-[200px_50px_50px_50px] p-4 sm:p-6 shadow-lg row-span-2 relative overflow-hidden">
                 <div className="absolute inset-0 w-full h-full">
                   <img
-                    src="/src/images/90449.jpg"
+                    src="/90449.jpg"
                     alt="Network Icon"
                     className="w-full h-full object-cover mix-blend-multiply opacity-90"
                   />

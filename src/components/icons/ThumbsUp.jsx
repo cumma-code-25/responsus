@@ -1,5 +1,5 @@
 import React from 'react';
-import thumbsSvg from '../../images/thumbs.svg';
+import thumbsSvg from '../../../public/thumbs.svg';
 
 export const ThumbsUp = ({ className = '' }) => (
   <img 

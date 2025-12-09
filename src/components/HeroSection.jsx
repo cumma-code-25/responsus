@@ -20,7 +20,7 @@ const Hero = () => {
           <h1 className="mt-8 md:mt-0 text-3xl sm:text-5xl md:text-6xl font-bold leading-tight text-green-600 lg:text-8xl font-sans">
             Equipping <span className="text-gray-800">Enablers</span>
             <span className="inline-block ml-2 align-middle">
-              <img src="/src/images/on.svg" alt="" className="w-10 sm:w-12 md:w-16 h-auto" />
+              <img src="/on.svg" alt="" className="w-10 sm:w-12 md:w-16 h-auto" />
             </span>
           </h1>
 
@@ -36,7 +36,7 @@ const Hero = () => {
           <div className="mt-6 sm:mt-8 space-y-6">
            <div className="relative ml-0 sm:ml-16 md:ml-24">
 
-            <img src="/src/images/arrow2.png" alt="Arrow" className="hidden sm:block absolute -top-[83px] -left-[79px] w-[89px] h-[120px] transform scale-x-[1]" />
+            <img src="/arrow2.png" alt="Arrow" className="hidden sm:block absolute -top-[83px] -left-[79px] w-[89px] h-[120px] transform scale-x-[1]" />
 
             <p className="text-sm-center text-lg sm:text-xl text-gray-800 font-medium leading-snug pl-10 sm:pl-2">
               They need equipped enablers.
@@ -46,7 +46,7 @@ const Hero = () => {
           </div>
          
           <div className="relative sm:absolute bottom-0 left-0 sm:left-1/2 sm:-translate-x-1/2 md:translate-x-[-20%] md:left-[95%] z-30 w-max text-left mt-8 sm:mt-0">
-                <img src="/src/images/twirl.svg" alt="" className="hidden sm:block -ml-36 relative h-14 top-24 rotate-[20deg]"/>
+                <img src="/twirl.svg" alt="" className="hidden sm:block -ml-36 relative h-14 top-24 rotate-[20deg]"/>
                <div className="text-sm-center flex items-start gap-2 ml-10 sm:-ml-[33px]">
                  <div className="text-lg sm:text-xl md:text-2xl font-medium text-gray-900 space-y-1 leading-tight font-sans">
                     <p>Rural women.</p>
@@ -95,7 +95,7 @@ const Hero = () => {
                         }}
                       >
                         <img
-                          src="/src/images/group2.png"
+                          src="/group2.png"
                           alt="Member 1"
                           className="w-full h-full object-contain" // Use h-full to fill container
                           style={{
@@ -138,12 +138,12 @@ const Hero = () => {
                 </div>
               </div>
               <img
-                src="/src/images/arrow.png"
+                src="/arrow.png"
                 alt="first arrow"
                 className="hidden sm:block absolute left-[80%] top-[140px] sm:top-[165px] -translate-x-[70%] w-[60px] sm:w-[70px] md:w-[80px] h-[78px] sm:h-[88px] md:h-[98px] rotate-[-5deg] z-10 pointer-events-none"
               />
                <img
-                src="/src/images/arrow.png"
+                src="/arrow.png"
                 alt="first arrow"
                 className="block sm:hidden absolute left-[95%] top-[140px] sm:top-[165px] -translate-x-[70%] w-[40px] sm:w-[70px] md:w-[80px] h-[58px] sm:h-[88px] md:h-[98px] rotate-[-5deg] z-10 pointer-events-none"
               />
@@ -167,7 +167,7 @@ const Hero = () => {
                   style={{ height: "120px" }}
                 >
                   <img
-                    src="/src/images/Group.png"
+                    src="/Group.png"
                     alt="Member 1"
                     className="w-full h-auto object-cover"
                     style={{ minHeight: "120px sm:140px md:160px" }} // Responsive minimum height
@@ -181,12 +181,12 @@ const Hero = () => {
               </div>
 
               <img
-                src="/src/images/arrow.png"
+                src="/arrow.png"
                 alt="first arrow"
                 className="hidden sm:block absolute left-[60%] bottom-[1px] -translate-x-[70%] w-[50px] sm:w-[60px] h-[80px] sm:h-[100px] rotate-[115deg] z-10 pointer-events-none"
               />
               <img
-                src="/src/images/arrow.png"
+                src="/arrow.png"
                 alt="first arrow"
                 className="block sm:hidden absolute left-[55%] bottom-[1px] -translate-x-[70%] w-[50px] sm:w-[60px] h-[60px] sm:h-[100px] rotate-[115deg] z-10 pointer-events-none"
               />
@@ -240,12 +240,12 @@ const Hero = () => {
                 </div>
               </div>
               <img
-                src="/src/images/arrow.png"
+                src="/arrow.png"
                 alt="first arrow"
                 className="hidden sm:block absolute right-[35%] scale-x-[-1] top-[140px] sm:top-[165px] -translate-x-[70%] w-[60px] sm:w-[70px] h-[78px] sm:h-[98px] rotate-[175deg] z-10 pointer-events-none"
               />
                             <img
-                src="/src/images/arrow.png"
+                src="/arrow.png"
                 alt="first arrow"
                 className="block sm:hidden absolute right-[35%] scale-x-[-1] top-[140px] sm:top-[165px] -translate-x-[70%] w-[60px] sm:w-[70px] h-[78px] sm:h-[98px] rotate-[175deg] z-10 pointer-events-none"
               />

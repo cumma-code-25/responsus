@@ -4,12 +4,12 @@ import "swiper/css/autoplay";
 import { Autoplay } from "swiper/modules";
 
 // Assuming these paths are correct for your project structure
-import I1 from "/src/images/I1.png";
-import I2 from "/src/images/I2.png";
-import I4 from "/src/images/I4.png";
-import I5 from "/src/images/I5.png";
-import I6 from "/src/images/I6.png";
-import I7 from "/src/images/I7.jpg";
+import I1 from "/I1.png";
+import I2 from "/I2.png";
+import I4 from "/I4.png";
+import I5 from "/I5.png";
+import I6 from "/I6.png";
+import I7 from "/I7.jpg";
 
 export default function ImpactCarousel() {
   const images = [I1, I2, I4, I5, I6, I7];

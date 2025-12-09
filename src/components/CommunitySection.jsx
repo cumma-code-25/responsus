@@ -51,13 +51,13 @@ const CommunitySection = () => {
           
           {/* IMAGE LAYER */}
           <img 
-            src="/src/images/hero.svg" 
+            src="/hero.svg" 
             alt="Community Gathering" 
             className="hidden md:block absolute inset-0 w-full h-full object-cover"
           />
 
            <img 
-            src="/src/images/image.png" 
+            src="/image.png" 
             alt="Community Gathering" 
             className="block md:hidden absolute inset-0 w-full h-full object-cover"
           />

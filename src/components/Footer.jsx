@@ -22,7 +22,7 @@ const Footer = () => {
           
           {/* Logo Construction */}
           <div className="flex items-center gap-2 mb-6">
-            <img src="/src/images/logo.svg" alt="Logo" className="h-8 w-36 object-contain" />
+            <img src="/logo.svg" alt="Logo" className="h-8 w-36 object-contain" />
           </div>
 
           {/* Description Text */}

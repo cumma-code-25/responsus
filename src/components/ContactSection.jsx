@@ -38,7 +38,7 @@ export default function ContactSection() {
             <div className="flex">
               <Asterisk className="h-6 w-6 text-green-600 mb-2" />
               <img
-                src="/src/images/flake.svg"
+                src="/flake.svg"
                 alt="flake"
                 className="h-6 w-4 ml-2"
               />
@@ -75,32 +75,32 @@ export default function ContactSection() {
             
             {/* Decorative elements - Hidden on mobile, visible on lg screens */}
             <img
-              src="/src/images/rect1.svg"
+              src="/rect1.svg"
               alt="Rectangle 1"
               className="hidden lg:block relative -ml-19 -mt-50"
             />
             <img
-              src="/src/images/rect2.svg"
+              src="/rect2.svg"
               alt="Rectangle 2"
               className="hidden lg:block -ml-92 -mt-6"
             />
             <img
-              src="/src/images/triangle.svg"
+              src="/triangle.svg"
               alt="Triangle 1"
               className="hidden lg:block relative -ml-215 -mt-22 z-100"
             />
             <img
-              src="/src/images/rect1.svg"
+              src="/rect1.svg"
               alt="Rectangle 1 Right"
               className="hidden lg:block absolute -right-7 bottom-55 -mr-12 -mb-12 z-10 transform scale-x-[-1]"
             />
             <img
-              src="/src/images/rect2.svg"
+              src="/rect2.svg"
               alt="Rectangle 2 Right"
               className="hidden lg:block absolute right-28 bottom-18 -mr-24 -mb-6 z-10 transform scale-x-[-1]"
             />
             <img
-              src="/src/images/triangle.svg"
+              src="/triangle.svg"
               alt="Triangle 1 Right"
               className="hidden lg:block absolute right-12 bottom-31 -mr-36 -mb-16 z-10 transform scale-x-[-1]"
             />

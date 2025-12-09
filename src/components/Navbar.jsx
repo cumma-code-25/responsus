@@ -25,7 +25,7 @@ const Navbar = () => {
           <div className="flex items-center gap-2">
              <a href="#home" onClick={(e) => { e.preventDefault(); scrollToSection('home'); }}>
               {/* Ensure this path is correct in your project */}
-              <img src="/src/images/logo.svg" alt="Logo" className="h-8 w-36 object-contain" />
+              <img src="/logo.svg" alt="Logo" className="h-8 w-36 object-contain" />
             </a>
           </div>
 
